@@ -8,7 +8,7 @@
 - Si los componentes son compatibles y están todos los necesarios, podrá encender el ordenador. Y si no lo son o falta alguno imprescindible, no se encenderá.
 - Reloj digital para controlar el tiempo que lleva/queda. El usuario podrá definir el tiempo.
 
-# Difusión del MVP
+## Difusión
 
 - Capturas en imágenes y vídeos.
 
