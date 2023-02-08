@@ -2,5 +2,5 @@
 
 ## Algunas preguntas respondidas en esta Wiki
 
-- ¿Cuál es el Producto Mínimo Viable que va a desarrollarse?
+- [¿Cuál es el Producto Mínimo Viable que va a desarrollarse?](MVP)
 - ¿Cómo configuro el entorno de desarrollo para generar una APK compatible?
