@@ -35,12 +35,12 @@ No obstante, hay un par de cosas que pueden probarse (aunque ninguna es simple):
 
 ## Distribución de ramas
 
-- **Main**: Rama en la que hacer merge una vez que el desarrollo haya pasado por la rama testing.
-- **Testing**: Rama en la que no se añaden nuevas funcionalidades, sino que solamente se corrigen errores. Si no hay errores y se hace una build correcta, hacer merge en la rama Main.
+- **main**: Rama en la que hacer merge una vez que el desarrollo haya pasado por la rama testing.
+- **testing**: Rama en la que no se añaden nuevas funcionalidades, sino que solamente se corrigen errores. Si no hay errores y se hace una build correcta, hacer merge en la rama Main.
 - **Develop**: Rama en la que se hace merge de las ramas de los diferentes equipos de desarrollo o arte. Si se unen varias sin conflicto, hacer merge a Testing.
-- **Art**: Rama única para trabajar en la creación de assets. Una vez un asset nuevo esté finalizado, hacer merge con Develop.
-- **Develop Alberti**: Rama de desarrollo para las tareas asignadas al alumnado del IES Rafael Alberti. Si están trabajando en diferentes tareas al mismo tiempo, pueden crearse varias ramas (Develop Alberti 2, Develop Alberti 3...), pero no es recomendable. Una vez se ha añadido una funcionalidad nueva mínima, hacer merge con Develop para evitar conflictos con otras.
-- **Develop Clara**: Rama de desarrollo para las tareas asignadas al alumnado del IES Clara del Rey. Si están trabajando en diferentes tareas al mismo tiempo, pueden crearse varias ramas (Develop Clara 2, Develop Clara 3...), pero no es recomendable. Una vez se ha añadido una funcionalidad nueva mínima, hacer merge con Develop para evitar conflictos con otras.
+- **art**: Rama única para trabajar en la creación de assets. Una vez un asset nuevo esté finalizado, hacer merge con Develop.
+- **develop-alberti**: Rama de desarrollo para las tareas asignadas al alumnado del IES Rafael Alberti. Si están trabajando en diferentes tareas al mismo tiempo, pueden crearse varias ramas (Develop Alberti 2, Develop Alberti 3...), pero no es recomendable. Una vez se ha añadido una funcionalidad nueva mínima, hacer merge con Develop para evitar conflictos con otras.
+- **develop-clara**: Rama de desarrollo para las tareas asignadas al alumnado del IES Clara del Rey. Si están trabajando en diferentes tareas al mismo tiempo, pueden crearse varias ramas (Develop Clara 2, Develop Clara 3...), pero no es recomendable. Una vez se ha añadido una funcionalidad nueva mínima, hacer merge con Develop para evitar conflictos con otras.
 
 ## Directrices
 
