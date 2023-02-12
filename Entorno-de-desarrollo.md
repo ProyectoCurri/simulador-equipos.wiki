@@ -13,7 +13,7 @@
 - UE 4.27
 - Descargar con Android SDK Manager en Android Studio
   - Android SDK Platform 29 (Android 10.0 Q)
-  - Android SDK Build-tools 29.0.3 (aunque en realidad usa la versión más alta que haya instalada en el sistema y no he encontrado cómo modificar esto)
+  - Android SDK Build-tools 29.0.2 (aunque en realidad usa la versión más alta que haya instalada en el sistema y no he encontrado cómo modificar esto) 🚨Ojo con utilizar versiones más recientes, en especial a partir de la 30, porque se ha eliminado la herramienta DX que es utilizada por AutomationTool.
   - Android NDK 23.0.7599858
 - Java (para Gradle) en mi caso jdk-11.0.18+10 Temurin desde [Adoptium.net](https://adoptium.net/temurin/releases/) 🚨 Ojo con utilizar versiones recientes del JDK o dará errores de construcción.
 - [Meta Quest Developer Hub](https://developer.oculus.com/documentation/unreal/ts-odh/)
@@ -26,6 +26,10 @@
      - Desmarcar soporte armv7
      - Marcar soporte arm64
 
-## Build
+## Empaquetar
 
-Hacer el build mediante `Archivo > Empaquetar el proyecto > Android > Android (ASTC)` en lugar de desde `Lanzar` para asegurarnos de que se crea un APK correctamente, a veces se despliega bien en las gafas mediante `Launch` pero luego falla al empaquetar. [ASTC](https://developer.android.com/guide/playcore/asset-delivery/texture-compression) es el formato de compresión de texturas.
+Hacer el build mediante `Archivo > Empaquetar el proyecto > Android > Android (Multi: ASTC,DXT,ETC2)` en lugar de desde `Lanzar` para asegurarnos de que se crea un APK correctamente, a veces se despliega bien en las gafas mediante `Launch` pero luego falla al empaquetar.
+
+## Desplegar
+
+Utiliza la aplicación Meta Quest Developer Hub para subir al visor el APK recién empaquetado.
