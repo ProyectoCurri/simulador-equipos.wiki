@@ -6,6 +6,8 @@ Esto hace que el desarrollo basado en branches y merges sea inviable, a no ser q
 
 Solamente podremos hacerlo cuando se trate de archivos de código C++.
 
+A pesar de esto, se pueden realizar comparaciones entre diferentes versiones de Assets y Blueprints dentro del propio entorno de desarrollo tal y como se describe en [Diffing Unreal Assets](https://www.unrealengine.com/en-US/blog/diffing-unreal-assets). La comparación entre Blueprints se realiza de forma nativa, mientras que la comparación de Assets se puede realizar con una herramienta externa como por ejemplo [KDiff3](https://kdiff3.sourceforge.net/).
+
 # Opciones disponibles
 
 ## Desarrollo síncrono en la misma red local
@@ -58,3 +60,4 @@ No obstante, hay un par de cosas que pueden probarse (aunque ninguna es simple):
 - [Getting Started with Multi-User Editing](https://docs.unrealengine.com/4.27/en-US/ProductionPipelines/MultiUserEditing/QuickStart/)
 - [Avoiding binary conflicts when using Git](https://medium.com/@douglaslassance/avoiding-binary-conflicts-when-using-git-3f220dfa6487)
 - [Git with Unreal Engine 5](https://www.anchorpoint.app/blog/git-with-unreal-engine-5)
+- [KDiff3](https://kdiff3.sourceforge.net/)
