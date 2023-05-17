@@ -1,3 +1,6 @@
+Estas son las instrucciones para la instalación de la versión de OculusVR de Unreal Engine, utiliza una versión personalizada del motor gráfico.
+
+
 Oculus-VR/UnrealEngine
 =============
  
