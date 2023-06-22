@@ -1,3 +1,5 @@
+![Logo Curri](https://github.com/ProyectoCurri/simulador-equipos/blob/main/img/Logo-Curri.png?raw=true)
+
 # Documentación del proyecto
 
 ## Algunas preguntas respondidas en esta Wiki
