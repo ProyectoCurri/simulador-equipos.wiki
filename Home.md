@@ -1,4 +1,4 @@
-![Logo Curri](https://github.com/ProyectoCurri/simulador-equipos/blob/main/img/Logo-Curri.png?raw=true)
+![Logo Curri](https://github.com/ProyectoCurri/simulador-equipos/blob/main/img/Logo-Curri-min.png?raw=true)
 
 # Documentación del proyecto
 
